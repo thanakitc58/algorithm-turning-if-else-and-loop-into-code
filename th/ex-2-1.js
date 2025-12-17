@@ -53,6 +53,23 @@ const breedArray1 = [
     "German Shepherd": 10,
   };
   
+function  countDogByBreed(breedArray) {
+    let breedcount = {}
+    for (let i = 0; i < breedArray.length; i++) {
+      if(breedcount[breedArray[i]] === undefined){
+        breedcount[breedArray[i]] = 1;
+      }else {
+        breedcount[breedArray[i]] += 1;
+      }
+    }
+    return breedcount
+}
+
+  
   console.log(dogFrequency["German Shepherd"]); // 10
   console.log(dogFrequency["Shih Tzu"]); // undefined
-  
+   
+  let result1 = countDogByBreed(breedArray1)
+  let result2 = countDogByBreed(breedArray2)
+  console.log(result1);
+  console.log(result2);

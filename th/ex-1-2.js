@@ -12,3 +12,40 @@ console.log(countNumbers(numbers1)); // { positive: 4, negative: 2, zero: 3 }
 
 const number2 = [0, -4, -1, -5, 6, 0];
 console.log(countNumbers(number2)); // { positive: 1, negative: 3, zero: 2 }
+
+
+function countNumbers(numbers) {
+        let positive = 0
+        let negative = 0
+        let zero = 0
+    for (let i = 0; i < numbers.length; i++) {
+       
+        if(numbers[i] === 0){
+            zero++
+        }else if(numbers[i] > 0 ){
+            positive++
+        }else{
+            negative++
+        }
+    
+    }
+    return {
+        positive:positive,
+        negative:negative,
+        zero:zero,
+    }
+
+    // ถ้าจะเก็บเป็น Arry
+    // let resultArray = [];
+    // resultArray.push(positive);
+    // resultArray.push(negative);
+    // resultArray.push(zero);
+    // return resultArray;
+    
+}
+let result = countNumbers(numbers1)
+let result2 = countNumbers(number2)
+
+console.log(result);
+console.log(result2);
+

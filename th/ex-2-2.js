@@ -24,3 +24,19 @@ const scores = [
 
 console.log(calculateAverageScore(scores, 1)); // 86.75
 console.log(calculateAverageScore(scores, 3)); // 80
+
+function calculateAverageScore(scores, classNumber) {
+  let sumscore = 0;
+  let coutstuden = 0;
+  for (let i = 0; i < scores.length; i++) {
+    if(scores[i].classNumber === classNumber){
+      sumscore += scores[i].mathScore ;
+      coutstuden++ 
+    }
+  }
+  return sumscore/coutstuden
+
+}
+
+console.log(calculateAverageScore(scores, 1))
+console.log(calculateAverageScore(scores, 2))
